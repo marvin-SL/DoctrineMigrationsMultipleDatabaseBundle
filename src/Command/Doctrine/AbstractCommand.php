@@ -33,7 +33,7 @@ abstract class AbstractCommand extends Command
      *
      * @return DependencyFactory[]
      */
-    public function getDependencyFactories(string $entityManager = null): array
+    public function getDependencyFactories(?string $entityManager = null): array
     {
         $dependencyFactories = [];
 
